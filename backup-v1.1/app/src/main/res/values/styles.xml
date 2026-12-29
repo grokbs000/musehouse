@@ -1,0 +1,30 @@
+<resources>
+    <color name="start_background">#EFF3F8</color>
+    <color name="icon_background">#0B0F17</color>
+
+    <style name="MuseStart" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/start_background</item>
+        <item name="android:statusBarColor">@color/start_background</item>
+        <item name="android:navigationBarColor">@color/start_background</item>
+    </style>
+
+    <style name="MuseDark" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#4DF0C8</item>
+        <item name="android:colorPrimary">#141A26</item>
+        <item name="android:windowBackground">@color/muse_dark</item>
+        <item name="android:statusBarColor">@color/muse_dark</item>
+        <item name="android:navigationBarColor">#141A26</item>
+        <item name="android:colorBackgroundFloating">#1C2433</item>
+    </style>
+
+    <style name="MuseLight" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#00796B</item>
+        <item name="android:colorPrimary">#00796B</item>
+        <item name="android:windowBackground">@color/muse_light</item>
+        <item name="android:statusBarColor">@color/muse_light</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <color name="muse_dark">#0B0F17</color>
+    <color name="muse_light">#EFF3F8</color>
+</resources>
